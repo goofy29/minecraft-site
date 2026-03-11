@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minecraft Skin Maker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Minecraft Skin Maker</h1>
+
+    <input type="file" id="uploadSkin">
+    <canvas id="skinCanvas" width="256" height="256"></canvas>
+    <br>
+    <button onclick="downloadSkin()">Download Skin</button>
+
+    <script src="skin-editor.js"></script>
+</body>
+</html>

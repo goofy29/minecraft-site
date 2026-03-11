@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minecraft Modpacks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Minecraft Modpacks</h1>
+
+    <h2>Upload Your Modpack</h2>
+    <input type="file">
+    <button>Upload</button>
+
+    <h2>Download Modpacks</h2>
+    <ul>
+        <li><a href="assets/modpack1.zip">Survival Modpack</a></li>
+        <li><a href="assets/modpack2.zip">Tech Modpack</a></li>
+    </ul>
+</body>
+</html>
